@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRUNCH CLUB | สูตรลับความกรอบ</title>
+  <style>
+    :root {
+      --yellow: #FFDE59; --cream: #FFFDF0; --coral: #FF914D; --pink: #FF66C4; --green: #7ED957; --dark: #1E1E1E;
+      --border: 3px solid #1E1E1E; --shadow: 5px 5px 0px #1E1E1E; --shadow-lg: 8px 8px 0px #1E1E1E;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Sukhumvit Set', 'Kanit', sans-serif; }
+    body { background-color: var(--green); color: var(--dark); }
+
+    header { background: var(--cream); border-bottom: var(--border); padding: 1rem 2rem; position: sticky; top: 0; z-index: 100; }
+    nav { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; }
+    .logo { font-size: 1.8rem; font-weight: 900; background: var(--pink); padding: 0.2rem 0.8rem; border: var(--border); box-shadow: var(--shadow); }
+    .nav-links { display: flex; gap: 1rem; list-style: none; }
+    .nav-links a { text-decoration: none; color: var(--dark); font-weight: 700; padding: 0.5rem 1rem; border: var(--border); background: var(--cream); box-shadow: var(--shadow); }
+    .nav-links a:hover, .nav-links a.active { background: var(--yellow); transform: translate(-2px, -2px); }
+
+    .container { max-width: 900px; margin: 3rem auto; padding: 0 2rem; }
+    .section-title { font-size: 3rem; text-align: center; font-weight: 900; margin-bottom: 2rem; background: var(--yellow); border: var(--border); box-shadow: var(--shadow-lg); padding: 0.5rem; }
+
+    .step-list { display: flex; flex-direction: column; gap: 1.5rem; }
+    .step-item { background: var(--cream); border: var(--border); box-shadow: var(--shadow-lg); padding: 1.5rem; display: flex; align-items: center; gap: 1.5rem; transition: 0.2s; }
+    .step-item:hover { transform: scale(1.02); }
+    .step-number { font-size: 2.5rem; font-weight: 900; background: var(--pink); border: var(--border); padding: 0.5rem 1.2rem; box-shadow: var(--shadow); }
+    .step-content h3 { font-size: 1.5rem; margin-bottom: 0.3rem; }
+
+    footer { background: var(--dark); color: var(--cream); text-align: center; padding: 2rem; border-top: var(--border); margin-top: 4rem; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">CRUNCH CLUB</div>
+      <ul class="nav-links">
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="services.html">เมนูเด็ด</a></li>
+        <li><a href="work.html">รีวิวความอร่อย</a></li>
+        <li><a href="process.html" class="active">สูตรลับ</a></li>
+        <li><a href="contact.html">ติดต่อเรา</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">HOW WE MAKE IT CRISPY!</h1>
+
+    <div class="step-list">
+      <div class="step-item">
+        <div class="step-number">01</div>
+        <div class="step-content">
+          <h3>คัดสรรไก่สดคุณภาพ</h3>
+          <p>เลือกใช้เฉพาะเนื้อไก่สดไม่ผ่านการหารไก่ฟาร์มปิด สะอาด ปลอดสาร 100%</p>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-number" style="background: var(--yellow);">02</div>
+        <div class="step-content">
+          <h3>หมักนุ่ม 24 ชั่วโมง</h3>
+          <p>หมักด้วยสมุนไพรและเครื่องเทศสูตรลับเฉพาะเข้าเนื้อ ให้รสชาติกลมกล่อมทุกคำ</p>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-number" style="background: var(--coral);">03</div>
+        <div class="step-content">
+          <h3>ทอด 2 รอบด้วยเทคนิคพิเศษ</h3>
+          <p>ควบคุมอุณหภูมิควิกไฟสองระดับ ทำให้ได้แป้งที่กรอบนานแต่เนื้อข้างในยังฉ่ำวาว</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 CRUNCH CLUB - BOLD & CRISPY!</p>
+  </footer>
+</body>
+</html>

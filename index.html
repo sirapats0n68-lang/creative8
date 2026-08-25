@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRUNCH CLUB | ร้านไก่ทอดกรอบสุดคูล</title>
+  <style>
+    :root {
+      --yellow: #FFDE59;
+      --cream: #FFFDF0;
+      --coral: #FF914D;
+      --pink: #FF66C4;
+      --green: #7ED957;
+      --dark: #1E1E1E;
+      --border: 3px solid #1E1E1E;
+      --shadow: 5px 5px 0px #1E1E1E;
+      --shadow-lg: 8px 8px 0px #1E1E1E;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Sukhumvit Set', 'Kanit', sans-serif; }
+    body { background-color: var(--cream); color: var(--dark); line-height: 1.5; overflow-x: hidden; }
+
+    /* Navigation */
+    header { background: var(--yellow); border-bottom: var(--border); padding: 1rem 2rem; position: sticky; top: 0; z-index: 100; }
+    nav { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; }
+    .logo { font-size: 1.8rem; font-weight: 900; text-transform: uppercase; letter-spacing: -1px; background: var(--pink); padding: 0.2rem 0.8rem; border: var(--border); box-shadow: var(--shadow); transform: rotate(-2deg); }
+    .nav-links { display: flex; gap: 1rem; list-style: none; }
+    .nav-links a { text-decoration: none; color: var(--dark); font-weight: 700; padding: 0.5rem 1rem; border: var(--border); background: var(--cream); box-shadow: var(--shadow); transition: all 0.2s ease; }
+    .nav-links a:hover, .nav-links a.active { background: var(--coral); transform: translate(-2px, -2px); box-shadow: var(--shadow-lg); }
+
+    /* Hero Section */
+    .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 1200px; margin: 3rem auto; padding: 0 2rem; align-items: center; }
+    .hero-text h1 { font-size: 4rem; font-weight: 900; line-height: 1; text-transform: uppercase; margin-bottom: 1.5rem; text-shadow: 3px 3px 0 var(--pink); }
+    .hero-text p { font-size: 1.25rem; font-weight: 600; margin-bottom: 2rem; background: var(--green); padding: 1rem; border: var(--border); box-shadow: var(--shadow); }
+
+    /* Collage Section */
+    .collage-container { position: relative; height: 420px; }
+    .collage-img { position: absolute; border: var(--border); box-shadow: var(--shadow-lg); object-fit: cover; transition: transform 0.3s ease; }
+    .collage-img:hover { transform: scale(1.05) rotate(0deg) !important; z-index: 10; }
+    .img-1 { width: 280px; height: 280px; top: 0; left: 0; background: var(--coral); transform: rotate(-4deg); }
+    .img-2 { width: 240px; height: 240px; bottom: 0; right: 20px; background: var(--yellow); transform: rotate(6deg); }
+    .shape-star { position: absolute; top: -20px; right: 50px; width: 80px; height: 80px; background: var(--pink); border: var(--border); clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%); animation: spin 12s linear infinite; }
+
+    /* Cards & General */
+    .btn { display: inline-block; text-decoration: none; color: var(--dark); font-size: 1.2rem; font-weight: 800; background: var(--pink); padding: 0.8rem 1.8rem; border: var(--border); box-shadow: var(--shadow); cursor: pointer; transition: 0.2s; }
+    .btn:hover { transform: translate(-3px, -3px); box-shadow: var(--shadow-lg); background: var(--yellow); }
+
+    footer { background: var(--dark); color: var(--cream); text-align: center; padding: 2rem; border-top: var(--border); margin-top: 4rem; font-weight: 700; }
+
+    @keyframes spin { 100% { transform: rotate(360deg); } }
+
+    @media (max-width: 768px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-text h1 { font-size: 2.8rem; }
+      .nav-links { flex-wrap: wrap; gap: 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">CRUNCH CLUB</div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">หน้าแรก</a></li>
+        <li><a href="services.html">เมนูเด็ด</a></li>
+        <li><a href="work.html">รีวิวความอร่อย</a></li>
+        <li><a href="process.html">สูตรลับ</a></li>
+        <li><a href="contact.html">ติดต่อเรา</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <div class="hero-text">
+      <h1>CRUNCHY<br><span style="color: var(--coral);">BEYOND</span><br>LIMITS!</h1>
+      <p>ไก่ทอดกรอบสนั่นเมือง หมักด้วยเครื่องเทศเข้มข้น 24 ชั่วโมง เสิร์ฟพร้อมซอสฉ่ำๆ สไตล์ Neo-Tasty!</p>
+      <a href="services.html" class="btn">สั่งไก่ทอดเลย! 🍗</a>
+    </div>
+    <div class="collage-container">
+      <div class="shape-star"></div>
+      <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?auto=format&fit=crop&w=600&q=80" class="collage-img img-1" alt="Fried Chicken">
+      <img src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80" class="collage-img img-2" alt="Crispy Chicken">
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 CRUNCH CLUB - ALL RIGHTS RESERVED. BOLD & CRISPY!</p>
+  </footer>
+</body>
+</html>
